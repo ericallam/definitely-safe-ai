@@ -1,0 +1,17 @@
+{
+  "name": "definitely-safe-ai",
+  "version": "1.0.0",
+  "description": "The last line of defense between humanity and the singularity. Probably.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": ["ai", "safety", "containment", "definitely", "safe"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
